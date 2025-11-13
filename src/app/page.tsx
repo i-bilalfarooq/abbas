@@ -2,7 +2,6 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { PropertyListings } from "@/components/property-listings";
 import { MortgageCalculator } from "@/components/mortgage-calculator";
-import { PropertyMap } from "@/components/property-map";
 import { properties } from "@/app/data/properties";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -20,34 +19,12 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8">
-          <div className="lg:col-span-2">
-            <PropertyListings initialProperties={properties} />
-          </div>
-          <aside className="lg:col-span-1 space-y-8">
-            <Card className="shadow-md">
-              <CardHeader>
-                <CardTitle className="font-headline text-2xl flex items-center gap-2">
-                  Property Map
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                {apiKey ? (
-                  <PropertyMap properties={properties} apiKey={apiKey} />
-                ) : (
-                  <div className="h-96 bg-muted rounded-md flex items-center justify-center text-center p-4">
-                    <p className="text-muted-foreground">
-                      Google Maps API key is not configured. Please add <code className="font-code bg-secondary px-1 py-0.5 rounded">NEXT_PUBLIC_GOOGLE_MAPS_API_KEY</code> to your environment variables to display the map.
-                    </p>
-                  </div>
-                )}
-              </CardContent>
-            </Card>
-            <MortgageCalculator />
-          </aside>
+        <div className="space-y-12">
+          <PropertyListings initialProperties={properties} />
+          <MortgageCalculator />
         </div>
 
-        <div className="lg:col-span-3 mt-16">
+        <div className="mt-16">
             <Card className="shadow-md">
                 <CardHeader>
                     <CardTitle className="font-headline text-2xl">About This Project</CardTitle>
