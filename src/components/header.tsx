@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/icons";
 
 export function Header() {
@@ -11,7 +10,6 @@ export function Header() {
             Abbas Real Estate
           </h1>
         </div>
-        <Button variant="outline" className="hidden sm:inline-flex border-accent text-accent hover:bg-accent hover:text-accent-foreground">Contact Us</Button>
       </div>
     </header>
   );

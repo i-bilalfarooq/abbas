@@ -15,7 +15,7 @@ export default function Home() {
         <div className="text-center mb-12">
           <h2 className="text-4xl font-headline font-bold mb-2 tracking-tight">Find Your Dream Home</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Browse our exclusive listings, visualize them on the map, and use our tools to plan your purchase.
+            Browse our exclusive listings and use our tools to plan your purchase.
           </p>
         </div>
 
