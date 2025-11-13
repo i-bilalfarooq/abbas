@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "property-1",
+      "description": "Modern suburban house with a two-car garage at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBob3VzZXxlbnwwfHx8fDE3NjI5NDc1MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern house"
+    },
+    {
+      "id": "property-2",
+      "description": "Luxury downtown apartment with city views.",
+      "imageUrl": "https://images.unsplash.com/photo-1597285112431-115a1f48bde2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBhcGFydG1lbnR8ZW58MHx8fHwxNzYyOTUzNzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury apartment"
+    },
+    {
+      "id": "property-3",
+      "description": "Cozy cottage in the countryside with a garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1614464818991-c205700bc6b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb3p5JTIwY290dGFnZXxlbnwwfHx8fDE3NjMwNDM1MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy cottage"
+    },
+    {
+      "id": "property-4",
+      "description": "Spacious family home with a large backyard.",
+      "imageUrl": "https://images.unsplash.com/photo-1606788075819-9574a6edfab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW1pbHklMjBob21lfGVufDB8fHx8MTc2Mjk3Nzk4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family home"
+    },
+    {
+      "id": "property-5",
+      "description": "Sleek urban loft with industrial design elements.",
+      "imageUrl": "https://images.unsplash.com/photo-1664159302000-cef53d678f4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1cmJhbiUyMGxvZnR8ZW58MHx8fHwxNzYzMDQ0ODk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban loft"
+    },
+    {
+      "id": "property-6",
+      "description": "Beachfront villa with an ocean view and private pool.",
+      "imageUrl": "https://images.unsplash.com/photo-1729605412149-5ee28815f9de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiZWFjaGZyb250JTIwdmlsbGF8ZW58MHx8fHwxNzYyOTI4NDY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beachfront villa"
+    },
+    {
+      "id": "property-7",
+      "description": "Historic brownstone in a quiet city neighborhood.",
+      "imageUrl": "https://images.unsplash.com/photo-1509837215409-c23841b8823e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwYnJvd25zdG9uZXxlbnwwfHx8fDE3NjMwNDQ4OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city brownstone"
+    },
+    {
+      "id": "property-8",
+      "description": "Mountain cabin retreat surrounded by pine trees.",
+      "imageUrl": "https://images.unsplash.com/photo-1520637645622-6740bb3491c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3VudGFpbiUyMGNhYmlufGVufDB8fHx8MTc2MjkyNDczNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain cabin"
+    }
+  ]
 }
