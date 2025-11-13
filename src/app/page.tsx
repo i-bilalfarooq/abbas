@@ -6,8 +6,6 @@ import { properties } from "@/app/data/properties";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export default function Home() {
-  const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
-
   return (
     <div className="flex flex-col min-h-screen bg-background">
       <Header />

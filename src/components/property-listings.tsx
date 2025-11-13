@@ -13,7 +13,6 @@ import {
 } from "@/components/ui/select";
 import { Slider } from "@/components/ui/slider";
 import { Search } from "lucide-react";
-import { PropertyMap } from "./property-map";
 
 type PropertyListingsProps = {
   initialProperties: Property[];
@@ -44,8 +43,6 @@ export function PropertyListings({ initialProperties }: PropertyListingsProps) {
     });
   }, [initialProperties, searchTerm, bedrooms, bathrooms, priceRange]);
   
-  const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || "";
-
   return (
     <div>
       <div className="bg-card p-4 rounded-lg shadow-md mb-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
@@ -121,17 +118,10 @@ export function PropertyListings({ initialProperties }: PropertyListingsProps) {
       </div>
       
       {filteredProperties.length > 0 ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {filteredProperties.map((property) => (
-              <PropertyCard key={property.id} property={property} />
-            ))}
-          </div>
-          <div className="hidden lg:block lg:col-span-1 h-full">
-            <div className="sticky top-24">
-              <PropertyMap properties={filteredProperties} apiKey={apiKey} />
-            </div>
-          </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          {filteredProperties.map((property) => (
+            <PropertyCard key={property.id} property={property} />
+          ))}
         </div>
       ) : (
         <div className="text-center py-16 bg-card rounded-lg shadow-md">
